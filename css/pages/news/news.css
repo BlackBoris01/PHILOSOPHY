@@ -986,3 +986,105 @@
     font-size: 13px;
   }
 }
+
+.news-article--course .news-article__hero img {
+  max-height: 760px;
+}
+
+.course-questions {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin: 0 0 28px;
+}
+
+.news-article__content .course-questions p {
+  margin: 0;
+  padding: 18px 16px;
+  background: var(--surface);
+  border-left: 3px solid var(--primary);
+  border-radius: 0 12px 12px 0;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 22px;
+  line-height: 1.3;
+}
+
+.course-lead {
+  font-size: 20px;
+}
+
+.course-program {
+  display: grid;
+  gap: 12px;
+  margin: 8px 0 28px;
+}
+
+.course-session {
+  display: grid;
+  grid-template-columns: 148px 1fr;
+  gap: 18px;
+  align-items: start;
+  padding: 18px 20px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.course-session__date {
+  font-weight: 600;
+  color: var(--primary);
+  line-height: 1.35;
+}
+
+.course-session h3 {
+  margin: 0 0 4px;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.news-article__content .course-session p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.course-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 28px;
+}
+
+.course-tags span {
+  padding: 4px 12px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.news-archive-item--course .news-archive__image img {
+  object-fit: cover;
+  height: 280px;
+}
+
+@media (max-width: 768px) {
+  .course-questions {
+    grid-template-columns: 1fr;
+  }
+
+  .news-article__content .course-questions p {
+    font-size: 20px;
+  }
+
+  .course-session {
+    grid-template-columns: 1fr;
+    gap: 6px;
+  }
+
+  .news-article--course .news-article__hero img {
+    max-height: 520px;
+  }
+}
