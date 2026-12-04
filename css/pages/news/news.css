@@ -1065,9 +1065,17 @@
   font-size: 14px;
 }
 
-.news-archive-item--course .news-archive__image img {
+.news-archive-item--featured.news-archive-item--course .news-archive__image {
+  float: right;
+  width: 168px;
+  margin: 0 0 16px 24px;
+}
+
+.news-archive-item--featured.news-archive-item--course .news-archive__image img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 9 / 16;
   object-fit: cover;
-  height: 280px;
 }
 
 @media (max-width: 768px) {
